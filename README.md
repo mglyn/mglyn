@@ -1,5 +1,9 @@
-## Hi there 👋
+### Hi, I'm mglyn
 
+CS graduate student at **USTC**, working on LLM & multimodal inference systems and GPU kernel optimization.
+
+- 😄 **Interests:** Attention / MoE kernels, speculative decoding, sequence parallelism, serving latency optimization
+- 🔭 **Open Source:** Contributor to [vLLM-Omni](https://github.com/vllm-project/vllm-omni/pulls?q=is%3Apr+author%3Amglyn+is%3Amerged) & [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amglyn)
 <!--
 **mglyn/mglyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
